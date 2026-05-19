@@ -1,0 +1,7 @@
+---
+  - hosts: localhost
+    tasks: 
+    - name: copy JAR file
+      copy:
+        scr: target/jenkins-demo-1.0-SNAPSHOT.jar
+        dest: /mnt/c/deployment/jenkins-demo-1.0-SNAPSHOT.jar
